@@ -1,42 +1,39 @@
-# 🧠 FocusFlow Study System
+FocusFlow Study System
 
 A focus-driven study web app designed to help students enter deep work, avoid distractions, and build consistent study momentum.
 
----
-
-## 🎯 Problem
+Problem
 
 Students don’t struggle to plan —  
 they struggle to **focus and complete tasks**.
 
----
 
-## 💡 Solution
+
+Solution
 
 FocusFlow helps users:
 - enter deep focus quickly  
 - stay consistent  
 - build study momentum  
 
----
 
-## ✨ Features
+
+Features
 
 - ⏱️ Focus Timer (Pomodoro)  
 - 📋 Task Management  
 - 🎮 XP & Streak System  
 - 📊 Smart Dashboard  
 
----
 
-## 🛠️ Tech Stack
+
+Tech Stack
 
 - HTML  
 - CSS  
 - JavaScript  
 
----
 
-## 🚀 Goal
+Goal
 
 To create a study tool students actually use.
