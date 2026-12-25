@@ -20,10 +20,10 @@ FocusFlow helps users:
 
 Features
 
-- ⏱️ Focus Timer (Pomodoro)  
-- 📋 Task Management  
-- 🎮 XP & Streak System  
-- 📊 Smart Dashboard  
+- Focus Timer (Pomodoro)  
+- Task Management  
+- XP & Streak System  
+- Smart Dashboard  
 
 
 
